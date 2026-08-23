@@ -70,3 +70,28 @@ See our [data usage policies](https://code.claude.com/docs/en/data-usage).
 We have implemented several safeguards to protect your data, including limited retention periods for sensitive information, restricted access to user session data, and clear policies against using feedback for model training.
 
 For full details, please review our [Commercial Terms of Service](https://www.anthropic.com/legal/commercial-terms) and [Privacy Policy](https://www.anthropic.com/legal/privacy).
+
+## 📊 Kod İstatistikleri
+
+<!-- ceran-loc:start -->
+> Kaynak: `ceran-loc v1.3.0` · git (.gitignore uygulandı) · 2026-08-23
+> Hariç: ceran-loc
+
+| Dosya | Kod | Yorum | Boş | Toplam |
+|---:|---:|---:|---:|---:|
+| 190 | **27.318** | 904 | 7.920 | 36.142 |
+
+| Uzantı | Kod | Yorum | Boş | Dosya | Pay |
+|---|---:|---:|---:|---:|---:|
+| `.md` | 22.598 | 297 | 7.100 | 101 | %82 |
+| `.sh` | 1.426 | 245 | 293 | 18 | %5 |
+| `.yml` | 1.069 | 9 | 138 | 17 | %3 |
+| `.py` | 732 | 298 | 200 | 12 | %2 |
+| `.ts` | 593 | 24 | 132 | 5 | %2 |
+| `.json` | 555 | 0 | 2 | 27 | %2 |
+| `.ps1` | 140 | 13 | 27 | 2 | %0 |
+| `dockerfile` | 61 | 12 | 18 | 1 | %0 |
+| `.mobileconfig` | 56 | 0 | 0 | 1 | %0 |
+| `.admx` | 28 | 0 | 0 | 1 | %0 |
+| _diğer (4)_ | 60 | 6 | 10 | 5 | %0 |
+<!-- ceran-loc:end -->
