@@ -74,16 +74,16 @@ For full details, please review our [Commercial Terms of Service](https://www.an
 ## 📊 Kod İstatistikleri
 
 <!-- ceran-loc:start -->
-> Kaynak: `ceran-loc v1.3.0` · git (.gitignore uygulandı) · 2026-08-23
+> Kaynak: `ceran-loc v1.3.0` · git (.gitignore uygulandı) · 2026-11-27
 > Hariç: ceran-loc
 
 | Dosya | Kod | Yorum | Boş | Toplam |
 |---:|---:|---:|---:|---:|
-| 190 | **27.318** | 904 | 7.920 | 36.142 |
+| 190 | **27.337** | 906 | 7.924 | 36.167 |
 
 | Uzantı | Kod | Yorum | Boş | Dosya | Pay |
 |---|---:|---:|---:|---:|---:|
-| `.md` | 22.598 | 297 | 7.100 | 101 | %82 |
+| `.md` | 22.617 | 299 | 7.104 | 101 | %82 |
 | `.sh` | 1.426 | 245 | 293 | 18 | %5 |
 | `.yml` | 1.069 | 9 | 138 | 17 | %3 |
 | `.py` | 732 | 298 | 200 | 12 | %2 |
